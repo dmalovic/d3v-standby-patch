@@ -1,0 +1,9 @@
+# Never commit ADAM firmware or patched updaters.
+*.bin
+*.app/
+D3V Updater*/
+resources/
+*.zip
+*.exe
+__pycache__/
+.DS_Store
