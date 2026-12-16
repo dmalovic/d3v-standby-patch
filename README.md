@@ -11,8 +11,9 @@ speakers still turn off on their own, just later.
 
 **Status (December 2026)**
 
-- **macOS:** tested on one pair. The update went through and the speakers work normally.
-  The longer timeout itself is still being confirmed.
+- **macOS: works.** Tested on one pair with a 4 hour timeout. The update went through, the
+  speakers stayed on well past the old 20 minutes of silence, and they went to standby on
+  their own after 4 hours, as set.
 - **Windows:** the script was tested against the files from ADAM's Windows installer, and
   the Windows updater finds its firmware the same way the Mac one does. Nobody has flashed
   from Windows yet. If you do, please [open an issue](../../issues) and say how it went.
